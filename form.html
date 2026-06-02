@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title> Water Timer</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div class="toast" id="toast">
+            <span id="toastMessage"></span>
+            <span class="close-btn"id="closeBtn">X</span>
+        </div>
+        <div class="container form-shell">
+            <h1 class="text-center mt-3 mb-4">Sign in to Water Tracker</h1>
+            <form class="auth-form" action="timer.html" method="get">
+                <label for="name">UserName:</label>
+                <input type="text" placeholder="Enter your name" id="name" name="name" required>
+
+                <label for="password">Password:</label>
+                <input type="password" placeholder="Enter your password" id="password" name="password" required>
+
+                <button type="submit" class="btn btn-primary">Sign in</button>
+                <p class="text-center mb-0 auth-note">Don't have an account? <button class="btn btn-primary" onclick="window.location.href='signup.html'">Sign up</button></p>
+            </form>
+        </div>
+        
+            <script src="form.js"></script>
+    </body>
+</html>

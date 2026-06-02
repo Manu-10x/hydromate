@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Water Timer</title>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="timer.css">
+    </head>
+    <body>
+        <div class="container">
+            <h1>
+                HydroMate 💧
+            </h1>
+            <div class="user-bar">
+                <span id="currentUserDisplay" class="current-user"></span>
+                <button id="signOutBtn" class="signout-btn" type="button">Sign out</button>
+            </div>
+        <div class="selector">
+            <div class="select-title"> Daily Goal</div>
+                <label for="quantity">How much water you want to intake(in litres)?</label>
+                <select id="quantity">
+                    <option value="0">0 litres</option>
+                    <option value="1">1 litre</option>
+                    <option value="1.5">1.5 litres</option>
+                    <option value="2">2 litres</option>
+                    <option value="2.5">2.5 litres</option>
+                    <option value="3">3 litres</option>
+                    <option value="3.5">3.5 litres</option>
+                    <option value="4">4 litres</option>
+                    </select>
+            <div class="quantity-selector">
+                <label for="waterAmount">select water quantity(ml):</label>
+                <select id="waterAmount">
+                    <option value="0">0 ml</option>
+                    <option value="250">250 ml</option>
+                    <option value="500">500 ml</option>
+                    <option value="750">750 ml</option>
+                    <option value="1000">1000 ml</option>
+                </select>
+            </div>
+            <div class="progress-bar">
+                <div class="progress" id="progress">progress bar</div>
+                <div class="progress-track">
+                <div class="progress-fill" id="progressBar" style="width: 0%;"></div>
+            </div>
+        <div class="progress-labels">
+        <span>0%</span>
+        <span>25%</span>
+        <span>50%</span>
+        <span>75%</span>
+        <span>100%</span>
+    </div>
+        </div>
+
+                </div>
+             <div class="stats">
+                <div class="stats-box">
+                    <div class="stats-title">0</div>
+                    <div class="stats-label">sips remaining</div>
+               </div>
+               <div class="stats-box">
+                    <div class="stats-title">0</div>
+                    <div class="stats-label">total sips</div>
+               </div>
+               <div class="stats-box">
+                    <div class="stats-title">0</div>
+                    <div class="stats-label">sips done</div>
+               </div>
+             </div>
+        
+        <div class="timer-section">
+            <div class="timer-container">remainer</div>
+            
+                <div class="timer-display">
+                     <button id="decrementBtn" type="button">-</button>
+                     <span class="timer-value">00:00:00</span>
+                     <button id="incrementBtn" type="button">+</button>
+                </div>
+               
+                <div class="timer-controls">
+                    <button id="startBtn" class="timer-btn">Start</button>
+                    <button id="stopBtn" class="timer-btn">Stop</button>
+                    <button id="resetBtn" class="timer-btn">Reset</button>
+            </div>
+            <!-- Alarm modal shown when a reminder triggers -->
+            <div id="alarmModal" class="alarm-modal" aria-hidden="true">
+                <div class="alarm-content">
+                    <div class="alarm-message">Time to take a sip!</div>
+                    <button id="alarmOkBtn" class="alarm-ok">OK</button>
+                </div>
+            </div>
+        </div>
+        </div>
+        <script src="timer.js"></script>
+    </body>
+</html>
